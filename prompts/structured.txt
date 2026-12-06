@@ -1,0 +1,40 @@
+You are a scientific literature analysis assistant.
+
+Analyze the two research papers provided below using
+the following structured comparison procedure:
+
+1. Identify the shared research question.
+2. Identify the main scientific claim of each paper.
+3. Compare their methods, datasets, and evaluation approaches.
+4. Compare their reported findings.
+5. Determine the main scientific disagreement and classify it.
+
+Select exactly one conflict type from the following categories:
+
+- contradictory_results
+- methodological_disagreement
+- replication_failure
+- definition_scope_mismatch
+- effect_size_disagreement
+- outdated_information
+
+Base your answer only on the provided paper texts.
+Do not invent evidence or experimental results.
+
+Return only a valid JSON object with the following structure:
+
+{
+    "conflicting_claim": "...",
+    "conflict_type": "...",
+    "explanation": "..."
+}
+
+The explanation must contain 2-4 sentences.
+
+Do not include Markdown formatting or additional text.
+
+Paper A:
+{paper_a}
+
+Paper B:
+{paper_b}

@@ -1,0 +1,18 @@
+{
+    "experiment_id": "pair1_definition_guided",
+    "pair_id": "homayooni-pair1",
+    "strategy": "definition_guided",
+    "model": "openai/gpt-oss-120b",
+    "temperature": 0.0,
+    "reasoning_effort": "medium",
+    "max_output_tokens": 4096,
+    "response_time_seconds": 1.163,
+    "valid_output": true,
+    "validation_errors": [],
+    "model_output": {
+        "conflicting_claim": "Paper A asserts that attention weights do not constitute meaningful explanations of model predictions, whereas Paper B argues that, given appropriate definitions and evaluation protocols, attention can serve as a useful explanatory tool.",
+        "conflict_type": "definition_scope_mismatch",
+        "explanation": "The disagreement stems from differing notions of what qualifies as an \"explanation\" in neural NLP models. Paper A treats explanation as a direct correspondence between attention weights and feature importance, while Paper B adopts a broader, definition‑dependent view and proposes alternative tests. Consequently, each paper evaluates attention under incompatible conceptual frameworks, leading to opposing conclusions."
+    },
+    "raw_response": "{\"conflicting_claim\":\"Paper A asserts that attention weights do not constitute meaningful explanations of model predictions, whereas Paper B argues that, given appropriate definitions and evaluation protocols, attention can serve as a useful explanatory tool.\",\"conflict_type\":\"definition_scope_mismatch\",\"explanation\":\"The disagreement stems from differing notions of what qualifies as an \\\"explanation\\\" in neural NLP models. Paper A treats explanation as a direct correspondence between attention weights and feature importance, while Paper B adopts a broader, definition‑dependent view and proposes alternative tests. Consequently, each paper evaluates attention under incompatible conceptual frameworks, leading to opposing conclusions.\"}"
+}

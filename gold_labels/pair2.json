@@ -1,0 +1,21 @@
+{
+    "pair_id": "homayooni-pair2",
+    "domain": "Recommender Systems and Collaborative Filtering",
+    "paper_a": {
+        "title": "Neural Collaborative Filtering",
+        "authors": "Xiangnan He, Lizi Liao, Hanwang Zhang, Liqiang Nie, Xia Hu, Tat-Seng Chua",
+        "year": 2017,
+        "doi_or_url": "https://doi.org/10.1145/3038912.3052569"
+    },
+    "paper_b": {
+        "title": "Neural Collaborative Filtering vs. Matrix Factorization Revisited",
+        "authors": "Steffen Rendle, Walid Krichene, Li Zhang, John Anderson",
+        "year": 2020,
+        "doi_or_url": "https://arxiv.org/abs/2005.09683"
+    },
+    "conflicting_claim": "Whether learned neural interaction functions outperform conventional dot-product similarity for collaborative filtering.",
+    "conflict_type": "replication_failure",
+    "evidence_a": "Section 4 and Figure 4 report recommendation performance using HR@10 and NDCG@10 on the MovieLens and Pinterest datasets. The authors report improvements from their proposed neural collaborative filtering framework.",
+    "evidence_b": "Section 3 revisits the original experiments using the same datasets and evaluation protocol. With appropriate hyperparameter selection, dot-product models outperform the proposed learned similarity functions.",
+    "explanation": "Paper A reports improved recommendation performance using neural interaction functions instead of conventional matrix factorization. Paper B re-evaluates this conclusion using carefully tuned dot-product baselines and finds that the reported neural advantage does not hold. The disagreement highlights the importance of baseline selection and hyperparameter optimization."
+}

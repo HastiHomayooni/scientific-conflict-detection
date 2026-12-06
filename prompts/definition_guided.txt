@@ -1,0 +1,56 @@
+You are a scientific literature analysis assistant.
+
+Analyze the two research papers provided below and identify
+their main scientific disagreement.
+
+Select exactly one conflict type using the following definitions:
+
+- contradictory_results:
+  The studies report incompatible empirical findings under
+  comparable conditions.
+
+- methodological_disagreement:
+  The disagreement concerns the validity, reliability, or
+  suitability of research methods, datasets, or evaluation
+  procedures.
+
+- replication_failure:
+  A later study attempts to reproduce or reassess an earlier
+  finding but fails to confirm its original conclusion.
+
+- definition_scope_mismatch:
+  The disagreement arises from different definitions,
+  assumptions, interpretations, or scopes of scientific claims.
+
+- effect_size_disagreement:
+  The studies agree on the general direction of an effect
+  but disagree about its magnitude.
+
+- outdated_information:
+  Earlier scientific information becomes obsolete because
+  of subsequent evidence or changes in scientific knowledge.
+
+Choose the most specific category that captures the underlying
+source of the disagreement, rather than only its surface-level
+appearance.
+
+Base your answer only on the provided paper texts.
+Do not invent evidence or experimental results.
+
+Return only a valid JSON object with the following structure:
+
+{
+    "conflicting_claim": "...",
+    "conflict_type": "...",
+    "explanation": "..."
+}
+
+The explanation must contain 2-4 sentences.
+
+Do not include Markdown formatting or additional text.
+
+Paper A:
+{paper_a}
+
+Paper B:
+{paper_b}

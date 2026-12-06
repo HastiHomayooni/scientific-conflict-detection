@@ -1,0 +1,10 @@
+Pair,Strategy,Gold Type,Predicted Type,Correct
+pair1,zero_shot,definition_scope_mismatch,methodological_disagreement,False
+pair1,structured,definition_scope_mismatch,contradictory_results,False
+pair2,zero_shot,replication_failure,contradictory_results,False
+pair2,structured,replication_failure,contradictory_results,False
+pair3,zero_shot,methodological_disagreement,contradictory_results,False
+pair3,structured,methodological_disagreement,contradictory_results,False
+pair1,definition_guided,definition_scope_mismatch,definition_scope_mismatch,True
+pair2,definition_guided,replication_failure,contradictory_results,False
+pair3,definition_guided,methodological_disagreement,methodological_disagreement,True

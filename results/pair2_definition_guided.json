@@ -1,0 +1,18 @@
+{
+    "experiment_id": "pair2_definition_guided",
+    "pair_id": "homayooni-pair2",
+    "strategy": "definition_guided",
+    "model": "openai/gpt-oss-120b",
+    "temperature": 0.0,
+    "reasoning_effort": "medium",
+    "max_output_tokens": 4096,
+    "response_time_seconds": 1.037,
+    "valid_output": true,
+    "validation_errors": [],
+    "model_output": {
+        "conflicting_claim": "Paper A asserts that replacing the inner product with an MLP‑based interaction function (NCF) yields significantly higher recommendation accuracy, while Paper B reports that, when properly tuned, the traditional dot‑product outperforms the MLP approach.",
+        "conflict_type": "contradictory_results",
+        "explanation": "The two studies present opposing empirical findings on the same task under comparable settings. Paper A’s experiments show NCF’s superiority over matrix factorization, whereas Paper B’s re‑evaluation finds the opposite when hyperparameters are optimized. This direct clash of performance results constitutes a contradictory results conflict."
+    },
+    "raw_response": "{\"conflicting_claim\":\"Paper A asserts that replacing the inner product with an MLP‑based interaction function (NCF) yields significantly higher recommendation accuracy, while Paper B reports that, when properly tuned, the traditional dot‑product outperforms the MLP approach.\",\"conflict_type\":\"contradictory_results\",\"explanation\":\"The two studies present opposing empirical findings on the same task under comparable settings. Paper A’s experiments show NCF’s superiority over matrix factorization, whereas Paper B’s re‑evaluation finds the opposite when hyperparameters are optimized. This direct clash of performance results constitutes a contradictory results conflict.\"}"
+}

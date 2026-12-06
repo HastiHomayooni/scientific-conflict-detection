@@ -1,0 +1,8 @@
+pandas
+matplotlib
+requests
+python-dotenv
+pypdf
+pymupdf
+jupyter
+ipykernel

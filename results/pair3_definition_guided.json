@@ -1,0 +1,18 @@
+{
+    "experiment_id": "pair3_definition_guided",
+    "pair_id": "homayooni-pair3",
+    "strategy": "definition_guided",
+    "model": "openai/gpt-oss-120b",
+    "temperature": 0.0,
+    "reasoning_effort": "medium",
+    "max_output_tokens": 4096,
+    "response_time_seconds": 1.39,
+    "valid_output": true,
+    "validation_errors": [],
+    "model_output": {
+        "conflicting_claim": "AtomNet is reported to achieve superior virtual‑screening performance on the DUDE benchmark, while another study argues that the apparent superiority is due to hidden biases in DUDE that inflate CNN results, making them no better than traditional docking.",
+        "conflict_type": "methodological_disagreement",
+        "explanation": "Paper A attributes high AUC scores to the effectiveness of the AtomNet architecture on DUDE, implying genuine predictive power. Paper B demonstrates that the same dataset contains analogue and decoy biases that artificially boost CNN enrichment, questioning the validity of the evaluation. The disagreement therefore centers on the appropriateness of the dataset and evaluation methodology used to claim superiority. This reflects a methodological conflict rather than a direct empirical contradiction."
+    },
+    "raw_response": "{\"conflicting_claim\":\"AtomNet is reported to achieve superior virtual‑screening performance on the DUDE benchmark, while another study argues that the apparent superiority is due to hidden biases in DUDE that inflate CNN results, making them no better than traditional docking.\",\"conflict_type\":\"methodological_disagreement\",\"explanation\":\"Paper A attributes high AUC scores to the effectiveness of the AtomNet architecture on DUDE, implying genuine predictive power. Paper B demonstrates that the same dataset contains analogue and decoy biases that artificially boost CNN enrichment, questioning the validity of the evaluation. The disagreement therefore centers on the appropriateness of the dataset and evaluation methodology used to claim superiority. This reflects a methodological conflict rather than a direct empirical contradiction.\"}"
+}

@@ -1,0 +1,21 @@
+{
+    "pair_id": "homayooni-pair1",
+    "domain": "Explainable AI and Natural Language Processing",
+    "paper_a": {
+        "title": "Attention is not Explanation",
+        "authors": "Sarthak Jain, Byron C. Wallace",
+        "year": 2019,
+        "doi_or_url": "https://aclanthology.org/N19-1357/"
+    },
+    "paper_b": {
+        "title": "Attention is not not Explanation",
+        "authors": "Sarah Wiegreffe, Yuval Pinter",
+        "year": 2019,
+        "doi_or_url": "https://aclanthology.org/D19-1002/"
+    },
+    "conflicting_claim": "Whether attention weights in recurrent neural networks can provide meaningful explanations of model predictions.",
+    "conflict_type": "definition_scope_mismatch",
+    "evidence_a": "Figure 1 shows two substantially different attention distributions producing the same prediction of 0.01. Table 2 reports weak and inconsistent correlations between attention weights and feature importance measures.",
+    "evidence_b": "Sections 3.2-3.4 and Section 4 introduce alternative evaluation methods, including uniform attention, random-seed variance calibration, diagnostic models and model-consistent adversarial training.",
+    "explanation": "Paper A argues that standard attention weights are generally unreliable as faithful explanations of predictions. Paper B challenges the assumptions behind this conclusion and argues that the usefulness of attention depends on the definition of explanation and the evaluation procedure. The disagreement therefore concerns the conditions under which attention can be considered explanatory rather than an unconditional contradiction."
+}

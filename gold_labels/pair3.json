@@ -1,0 +1,21 @@
+{
+    "pair_id": "homayooni-pair3",
+    "domain": "AI in Drug Discovery and Computational Biology",
+    "paper_a": {
+        "title": "AtomNet: A Deep Convolutional Neural Network for Bioactivity Prediction in Structure-based Drug Discovery",
+        "authors": "Izhar Wallach, Michael Dzamba, Abraham Heifets",
+        "year": 2015,
+        "doi_or_url": "https://arxiv.org/abs/1510.02855"
+    },
+    "paper_b": {
+        "title": "Hidden bias in the DUD-E dataset leads to misleading performance of deep learning in structure-based virtual screening",
+        "authors": "Lieyang Chen, Anthony Cruz, Steven Ramsey, Callum J. Dickson, Jose S. Duca, Viktor Hornak, David R. Koes, Tom Kurtzman",
+        "year": 2019,
+        "doi_or_url": "https://doi.org/10.1371/journal.pone.0220113"
+    },
+    "conflicting_claim": "Whether high CNN performance on the DUD-E benchmark demonstrates successful learning of generalizable protein-ligand interactions.",
+    "conflict_type": "methodological_disagreement",
+    "evidence_a": "Section 3 and Table 2 report strong virtual screening performance for AtomNet. The model achieves an AUC of at least 0.9 on 59 targets, corresponding to 57.8 percent of the DUD-E benchmark.",
+    "evidence_b": "Figure 4 and the corresponding results on page 7 show that receptor-ligand and ligand-only CNN models both achieve an average AUC of 0.98. Their performances are highly correlated, with an R-squared value of 0.98.",
+    "explanation": "Paper A presents strong benchmark performance as evidence of the potential of structure-based CNNs for bioactivity prediction. Paper B demonstrates that analogue and decoy biases in DUD-E can produce similarly high performance even without meaningful receptor information. This challenges the interpretation of benchmark performance as evidence of learned molecular recognition, although Paper B does not directly replicate or invalidate every AtomNet experiment."
+}

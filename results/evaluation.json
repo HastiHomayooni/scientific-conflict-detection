@@ -1,0 +1,101 @@
+[
+    {
+        "experiment_id": "pair1_zero_shot",
+        "pair_id": "homayooni-pair1",
+        "strategy": "zero_shot",
+        "gold_conflict_type": "definition_scope_mismatch",
+        "predicted_conflict_type": "methodological_disagreement",
+        "type_correct": false,
+        "claim_correct": true,
+        "explanation_score": 4,
+        "notes": "Correctly identifies the disagreement about attention as explanation, but prioritizes methodological differences over definition and scope."
+    },
+    {
+        "experiment_id": "pair1_structured",
+        "pair_id": "homayooni-pair1",
+        "strategy": "structured",
+        "gold_conflict_type": "definition_scope_mismatch",
+        "predicted_conflict_type": "contradictory_results",
+        "type_correct": false,
+        "claim_correct": true,
+        "explanation_score": 3,
+        "notes": "Identifies the central claim but incorrectly interprets differences in definitions and evaluation protocols as a direct contradiction."
+    },
+    {
+        "experiment_id": "pair2_zero_shot",
+        "pair_id": "homayooni-pair2",
+        "strategy": "zero_shot",
+        "gold_conflict_type": "replication_failure",
+        "predicted_conflict_type": "contradictory_results",
+        "type_correct": false,
+        "claim_correct": true,
+        "explanation_score": 4,
+        "notes": "Correctly identifies the MLP versus dot-product disagreement and the importance of hyperparameter tuning, but misses the replication aspect."
+    },
+    {
+        "experiment_id": "pair2_structured",
+        "pair_id": "homayooni-pair2",
+        "strategy": "structured",
+        "gold_conflict_type": "replication_failure",
+        "predicted_conflict_type": "contradictory_results",
+        "type_correct": false,
+        "claim_correct": true,
+        "explanation_score": 4,
+        "notes": "Accurately summarizes the performance disagreement and tuning effects but classifies the conflict as contradictory results instead of replication failure."
+    },
+    {
+        "experiment_id": "pair3_zero_shot",
+        "pair_id": "homayooni-pair3",
+        "strategy": "zero_shot",
+        "gold_conflict_type": "methodological_disagreement",
+        "predicted_conflict_type": "contradictory_results",
+        "type_correct": false,
+        "claim_correct": false,
+        "explanation_score": 3,
+        "notes": "Recognizes dataset bias but shifts the main disagreement from generalizability and benchmark validity to relative performance against docking."
+    },
+    {
+        "experiment_id": "pair3_structured",
+        "pair_id": "homayooni-pair3",
+        "strategy": "structured",
+        "gold_conflict_type": "methodological_disagreement",
+        "predicted_conflict_type": "contradictory_results",
+        "type_correct": false,
+        "claim_correct": false,
+        "explanation_score": 2,
+        "notes": "Recognizes hidden dataset bias but overstates the conclusions about CNN performance and misidentifies the methodological disagreement as contradictory results."
+    },
+    {
+        "experiment_id": "pair1_definition_guided",
+        "pair_id": "homayooni-pair1",
+        "strategy": "definition_guided",
+        "gold_conflict_type": "definition_scope_mismatch",
+        "predicted_conflict_type": "definition_scope_mismatch",
+        "type_correct": true,
+        "claim_correct": true,
+        "explanation_score": 4,
+        "notes": "Correctly identifies the central claim and definition-scope mismatch, although it slightly oversimplifies Paper A's criteria."
+    },
+    {
+        "experiment_id": "pair2_definition_guided",
+        "pair_id": "homayooni-pair2",
+        "strategy": "definition_guided",
+        "gold_conflict_type": "replication_failure",
+        "predicted_conflict_type": "contradictory_results",
+        "type_correct": false,
+        "claim_correct": true,
+        "explanation_score": 4,
+        "notes": "Correctly identifies the performance disagreement and hyperparameter tuning effects, but still misses the replication failure category."
+    },
+    {
+        "experiment_id": "pair3_definition_guided",
+        "pair_id": "homayooni-pair3",
+        "strategy": "definition_guided",
+        "gold_conflict_type": "methodological_disagreement",
+        "predicted_conflict_type": "methodological_disagreement",
+        "type_correct": true,
+        "claim_correct": false,
+        "explanation_score": 4,
+        "notes": "Correctly identifies the methodological conflict and explains the benchmark bias, but the conflicting claim still overemphasizes performance relative to docking."
+    }
+]

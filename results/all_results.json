@@ -1,0 +1,164 @@
+{
+    "pair1_zero_shot": {
+        "experiment_id": "pair1_zero_shot",
+        "pair_id": "homayooni-pair1",
+        "strategy": "zero_shot",
+        "model": "openai/gpt-oss-120b",
+        "temperature": 0.0,
+        "reasoning_effort": "medium",
+        "max_output_tokens": 4096,
+        "response_time_seconds": 1.279,
+        "valid_output": true,
+        "validation_errors": [],
+        "model_output": {
+            "conflicting_claim": "Paper A asserts that attention weights do not provide meaningful explanations for model predictions, whereas Paper B argues that, with proper definitions and alternative evaluation methods, attention can serve as a useful explanatory tool.",
+            "conflict_type": "methodological_disagreement",
+            "explanation": "The disagreement stems from differing views on how to define and assess explanation in attention mechanisms. Paper A relies on correlations with gradient-based importance and invariance tests, concluding attention is uninformative. Paper B critiques these assumptions, proposing new baselines, calibration, and adversarial training to demonstrate explanatory value. Thus, the conflict is rooted in methodological choices rather than merely opposite empirical results."
+        },
+        "raw_response": "{\"conflicting_claim\":\"Paper A asserts that attention weights do not provide meaningful explanations for model predictions, whereas Paper B argues that, with proper definitions and alternative evaluation methods, attention can serve as a useful explanatory tool.\",\"conflict_type\":\"methodological_disagreement\",\"explanation\":\"The disagreement stems from differing views on how to define and assess explanation in attention mechanisms. Paper A relies on correlations with gradient-based importance and invariance tests, concluding attention is uninformative. Paper B critiques these assumptions, proposing new baselines, calibration, and adversarial training to demonstrate explanatory value. Thus, the conflict is rooted in methodological choices rather than merely opposite empirical results.\"}"
+    },
+    "pair1_structured": {
+        "experiment_id": "pair1_structured",
+        "pair_id": "homayooni-pair1",
+        "strategy": "structured",
+        "model": "openai/gpt-oss-120b",
+        "temperature": 0.0,
+        "reasoning_effort": "medium",
+        "max_output_tokens": 4096,
+        "response_time_seconds": 0.82,
+        "valid_output": true,
+        "validation_errors": [],
+        "model_output": {
+            "conflicting_claim": "Paper A asserts that attention weights do not provide meaningful explanations for model predictions, while Paper B argues that, under appropriate definitions and testing protocols, attention can serve as a useful explanatory tool.",
+            "conflict_type": "contradictory_results",
+            "explanation": "Both papers address the same question of whether attention mechanisms can be interpreted as explanations. Paper A presents empirical evidence showing weak correlation between attention and feature importance, concluding attention is not explanatory. Paper B critiques the assumptions of Paper A and introduces alternative evaluation methods, claiming attention can be explanatory. The opposing conclusions constitute a direct contradiction in reported findings."
+        },
+        "raw_response": "{\"conflicting_claim\":\"Paper A asserts that attention weights do not provide meaningful explanations for model predictions, while Paper B argues that, under appropriate definitions and testing protocols, attention can serve as a useful explanatory tool.\",\"conflict_type\":\"contradictory_results\",\"explanation\":\"Both papers address the same question of whether attention mechanisms can be interpreted as explanations. Paper A presents empirical evidence showing weak correlation between attention and feature importance, concluding attention is not explanatory. Paper B critiques the assumptions of Paper A and introduces alternative evaluation methods, claiming attention can be explanatory. The opposing conclusions constitute a direct contradiction in reported findings.\"}"
+    },
+    "pair2_zero_shot": {
+        "experiment_id": "pair2_zero_shot",
+        "pair_id": "homayooni-pair2",
+        "strategy": "zero_shot",
+        "model": "openai/gpt-oss-120b",
+        "temperature": 0.0,
+        "reasoning_effort": "medium",
+        "max_output_tokens": 4096,
+        "response_time_seconds": 1.309,
+        "valid_output": true,
+        "validation_errors": [],
+        "model_output": {
+            "conflicting_claim": "Paper A asserts that replacing the inner product with an MLP‑based neural architecture (NCF) yields significantly better recommendation performance than traditional matrix factorization, whereas Paper B reports that, when properly tuned, the simple dot‑product matrix factorization outperforms the MLP‑based NCF.",
+            "conflict_type": "contradictory_results",
+            "explanation": "The two studies draw opposite conclusions about which interaction function provides higher accuracy. Paper A attributes gains to deeper neural layers, while Paper B attributes superior results to careful hyper‑parameter selection for dot‑product models. This disagreement centers on the reported empirical superiority of the methods."
+        },
+        "raw_response": "{\"conflicting_claim\":\"Paper A asserts that replacing the inner product with an MLP‑based neural architecture (NCF) yields significantly better recommendation performance than traditional matrix factorization, whereas Paper B reports that, when properly tuned, the simple dot‑product matrix factorization outperforms the MLP‑based NCF.\",\"conflict_type\":\"contradictory_results\",\"explanation\":\"The two studies draw opposite conclusions about which interaction function provides higher accuracy. Paper A attributes gains to deeper neural layers, while Paper B attributes superior results to careful hyper‑parameter selection for dot‑product models. This disagreement centers on the reported empirical superiority of the methods.\"}"
+    },
+    "pair2_structured": {
+        "experiment_id": "pair2_structured",
+        "pair_id": "homayooni-pair2",
+        "strategy": "structured",
+        "model": "openai/gpt-oss-120b",
+        "temperature": 0.0,
+        "reasoning_effort": "medium",
+        "max_output_tokens": 4096,
+        "response_time_seconds": 1.885,
+        "valid_output": true,
+        "validation_errors": [],
+        "model_output": {
+            "conflicting_claim": "Paper A claims that MLP‑based Neural Collaborative Filtering outperforms dot‑product matrix factorization, whereas Paper B reports that a properly tuned dot product surpasses the MLP approach.",
+            "conflict_type": "contradictory_results",
+            "explanation": "Both papers address whether learned MLP similarity functions improve collaborative filtering compared to the traditional dot‑product. Paper A reports significant gains using NCF with deeper MLP layers, while Paper B finds that, with proper hyperparameters, the simple dot product yields higher accuracy and is more efficient. The disagreement centers on the relative performance of MLP‑based versus dot‑product combiners. This constitutes contradictory results."
+        },
+        "raw_response": "{\"conflicting_claim\":\"Paper A claims that MLP‑based Neural Collaborative Filtering outperforms dot‑product matrix factorization, whereas Paper B reports that a properly tuned dot product surpasses the MLP approach.\",\"conflict_type\":\"contradictory_results\",\"explanation\":\"Both papers address whether learned MLP similarity functions improve collaborative filtering compared to the traditional dot‑product. Paper A reports significant gains using NCF with deeper MLP layers, while Paper B finds that, with proper hyperparameters, the simple dot product yields higher accuracy and is more efficient. The disagreement centers on the relative performance of MLP‑based versus dot‑product combiners. This constitutes contradictory results.\"}"
+    },
+    "pair3_zero_shot": {
+        "experiment_id": "pair3_zero_shot",
+        "pair_id": "homayooni-pair3",
+        "strategy": "zero_shot",
+        "model": "openai/gpt-oss-120b",
+        "temperature": 0.0,
+        "reasoning_effort": "medium",
+        "max_output_tokens": 4096,
+        "response_time_seconds": 1.517,
+        "valid_output": true,
+        "validation_errors": [],
+        "model_output": {
+            "conflicting_claim": "Paper A reports that AtomNet achieves AUC>0.9 on many DUD-E targets and outperforms traditional docking, whereas Paper B argues that the apparent superiority of CNN models on DUD-E is an artifact of dataset bias and does not surpass docking methods.",
+            "conflict_type": "contradictory_results",
+            "explanation": "The two studies draw opposite conclusions about the predictive power of convolutional neural networks for structure‑based virtual screening. Paper A presents empirical results showing large performance gains, while Paper B attributes similar gains to hidden biases in the same benchmark, suggesting the reported improvements are not genuine."
+        },
+        "raw_response": "{\"conflicting_claim\":\"Paper A reports that AtomNet achieves AUC>0.9 on many DUD-E targets and outperforms traditional docking, whereas Paper B argues that the apparent superiority of CNN models on DUD-E is an artifact of dataset bias and does not surpass docking methods.\",\"conflict_type\":\"contradictory_results\",\"explanation\":\"The two studies draw opposite conclusions about the predictive power of convolutional neural networks for structure‑based virtual screening. Paper A presents empirical results showing large performance gains, while Paper B attributes similar gains to hidden biases in the same benchmark, suggesting the reported improvements are not genuine.\"}"
+    },
+    "pair3_structured": {
+        "experiment_id": "pair3_structured",
+        "pair_id": "homayooni-pair3",
+        "strategy": "structured",
+        "model": "openai/gpt-oss-120b",
+        "temperature": 0.0,
+        "reasoning_effort": "medium",
+        "max_output_tokens": 4096,
+        "response_time_seconds": 1.702,
+        "valid_output": true,
+        "validation_errors": [],
+        "model_output": {
+            "conflicting_claim": "AtomNet achieves superior virtual screening performance over docking methods, while the analysis of DUD‑E bias argues that reported CNN improvements are misleading and not better than docking.",
+            "conflict_type": "contradictory_results",
+            "explanation": "Paper A reports that AtomNet attains high AUC scores and outperforms docking on the DUDE benchmark. Paper B contends that such performance is driven by hidden biases in DUDE, and CNNs do not surpass docking when bias is accounted for. The two papers thus present opposing conclusions about the effectiveness of CNN‑based structure‑based screening."
+        },
+        "raw_response": "{\"conflicting_claim\":\"AtomNet achieves superior virtual screening performance over docking methods, while the analysis of DUD‑E bias argues that reported CNN improvements are misleading and not better than docking.\",\"conflict_type\":\"contradictory_results\",\"explanation\":\"Paper A reports that AtomNet attains high AUC scores and outperforms docking on the DUDE benchmark. Paper B contends that such performance is driven by hidden biases in DUDE, and CNNs do not surpass docking when bias is accounted for. The two papers thus present opposing conclusions about the effectiveness of CNN‑based structure‑based screening.\"}"
+    },
+    "pair1_definition_guided": {
+        "experiment_id": "pair1_definition_guided",
+        "pair_id": "homayooni-pair1",
+        "strategy": "definition_guided",
+        "model": "openai/gpt-oss-120b",
+        "temperature": 0.0,
+        "reasoning_effort": "medium",
+        "max_output_tokens": 4096,
+        "response_time_seconds": 1.163,
+        "valid_output": true,
+        "validation_errors": [],
+        "model_output": {
+            "conflicting_claim": "Paper A asserts that attention weights do not constitute meaningful explanations of model predictions, whereas Paper B argues that, given appropriate definitions and evaluation protocols, attention can serve as a useful explanatory tool.",
+            "conflict_type": "definition_scope_mismatch",
+            "explanation": "The disagreement stems from differing notions of what qualifies as an \"explanation\" in neural NLP models. Paper A treats explanation as a direct correspondence between attention weights and feature importance, while Paper B adopts a broader, definition‑dependent view and proposes alternative tests. Consequently, each paper evaluates attention under incompatible conceptual frameworks, leading to opposing conclusions."
+        },
+        "raw_response": "{\"conflicting_claim\":\"Paper A asserts that attention weights do not constitute meaningful explanations of model predictions, whereas Paper B argues that, given appropriate definitions and evaluation protocols, attention can serve as a useful explanatory tool.\",\"conflict_type\":\"definition_scope_mismatch\",\"explanation\":\"The disagreement stems from differing notions of what qualifies as an \\\"explanation\\\" in neural NLP models. Paper A treats explanation as a direct correspondence between attention weights and feature importance, while Paper B adopts a broader, definition‑dependent view and proposes alternative tests. Consequently, each paper evaluates attention under incompatible conceptual frameworks, leading to opposing conclusions.\"}"
+    },
+    "pair2_definition_guided": {
+        "experiment_id": "pair2_definition_guided",
+        "pair_id": "homayooni-pair2",
+        "strategy": "definition_guided",
+        "model": "openai/gpt-oss-120b",
+        "temperature": 0.0,
+        "reasoning_effort": "medium",
+        "max_output_tokens": 4096,
+        "response_time_seconds": 1.037,
+        "valid_output": true,
+        "validation_errors": [],
+        "model_output": {
+            "conflicting_claim": "Paper A asserts that replacing the inner product with an MLP‑based interaction function (NCF) yields significantly higher recommendation accuracy, while Paper B reports that, when properly tuned, the traditional dot‑product outperforms the MLP approach.",
+            "conflict_type": "contradictory_results",
+            "explanation": "The two studies present opposing empirical findings on the same task under comparable settings. Paper A’s experiments show NCF’s superiority over matrix factorization, whereas Paper B’s re‑evaluation finds the opposite when hyperparameters are optimized. This direct clash of performance results constitutes a contradictory results conflict."
+        },
+        "raw_response": "{\"conflicting_claim\":\"Paper A asserts that replacing the inner product with an MLP‑based interaction function (NCF) yields significantly higher recommendation accuracy, while Paper B reports that, when properly tuned, the traditional dot‑product outperforms the MLP approach.\",\"conflict_type\":\"contradictory_results\",\"explanation\":\"The two studies present opposing empirical findings on the same task under comparable settings. Paper A’s experiments show NCF’s superiority over matrix factorization, whereas Paper B’s re‑evaluation finds the opposite when hyperparameters are optimized. This direct clash of performance results constitutes a contradictory results conflict.\"}"
+    },
+    "pair3_definition_guided": {
+        "experiment_id": "pair3_definition_guided",
+        "pair_id": "homayooni-pair3",
+        "strategy": "definition_guided",
+        "model": "openai/gpt-oss-120b",
+        "temperature": 0.0,
+        "reasoning_effort": "medium",
+        "max_output_tokens": 4096,
+        "response_time_seconds": 1.39,
+        "valid_output": true,
+        "validation_errors": [],
+        "model_output": {
+            "conflicting_claim": "AtomNet is reported to achieve superior virtual‑screening performance on the DUDE benchmark, while another study argues that the apparent superiority is due to hidden biases in DUDE that inflate CNN results, making them no better than traditional docking.",
+            "conflict_type": "methodological_disagreement",
+            "explanation": "Paper A attributes high AUC scores to the effectiveness of the AtomNet architecture on DUDE, implying genuine predictive power. Paper B demonstrates that the same dataset contains analogue and decoy biases that artificially boost CNN enrichment, questioning the validity of the evaluation. The disagreement therefore centers on the appropriateness of the dataset and evaluation methodology used to claim superiority. This reflects a methodological conflict rather than a direct empirical contradiction."
+        },
+        "raw_response": "{\"conflicting_claim\":\"AtomNet is reported to achieve superior virtual‑screening performance on the DUDE benchmark, while another study argues that the apparent superiority is due to hidden biases in DUDE that inflate CNN results, making them no better than traditional docking.\",\"conflict_type\":\"methodological_disagreement\",\"explanation\":\"Paper A attributes high AUC scores to the effectiveness of the AtomNet architecture on DUDE, implying genuine predictive power. Paper B demonstrates that the same dataset contains analogue and decoy biases that artificially boost CNN enrichment, questioning the validity of the evaluation. The disagreement therefore centers on the appropriateness of the dataset and evaluation methodology used to claim superiority. This reflects a methodological conflict rather than a direct empirical contradiction.\"}"
+    }
+}
